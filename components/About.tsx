@@ -1,8 +1,8 @@
 export default function About() {
     return (
-        <section id = "about">
-            <div>
-                <h2> a little about me </h2>
+        <section id = "about" className = "py-17.5">
+            <div className = "max-w-295 mx-auto px-7">
+                <h2 className = "font-display font-bold text-[2.1rem] mb-8"> a little about me </h2>
                 <div>
                     <div>
                         <span> who i am </span>
