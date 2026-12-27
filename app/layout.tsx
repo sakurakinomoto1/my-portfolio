@@ -27,7 +27,7 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  title: "Fariha Adil | Web and Content Developer Intern",
+  title: "Fariha Adil | Senior Web Developer and Content Strategy Intern",
 };
 
 export default function RootLayout({

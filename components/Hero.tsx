@@ -19,9 +19,7 @@ export default function Hero() {
           <p className="text-base max-w-120 mt-4.5 text-[#43485f]">
             I&apos;m a Computer Science student at the University of Houston who
             loves creating technology that solves real problems, empowers
-            communities, and puts people first. I love learning new tech and
-            building fun projects! When I&apos;m not coding, you can usually
-            find me binge-watching anime, baking, or lost in a good book.
+            communities, and puts people first! 
           </p>
 
           <div className="inline-flex items-center gap-2 mt-4.5 bg-card border-2 border-dark rounded-full pl-2.5 pr-3.5 py-1.5 font-mono text-[0.78rem] shadow-hard-sm">
