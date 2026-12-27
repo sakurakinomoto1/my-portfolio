@@ -5,25 +5,25 @@ export default function About() {
                 <h2 className = "font-display font-bold text-[2.1rem] mb-8"> a little about me </h2>
                 <div className = "grid grid-cols-2 gap-7.5">
                     <div className = "bg-card p-7 border-2 border-dark rounded-2xl shadow-[6px_6px_0_var(--color-dark)]">
-                        <span> who i am </span>
-                        <p> I love learning new tech and building fun projects! When I&apos;m not coding, you can usually find me binge-watching anime, baking, or lost in a good book.</p>
+                        <span className = "font-mono text-xs uppercase tracking-wider text-accent-quaternary-deep"> who i am </span>
+                        <p className = "mt-3 text-[#43485f]"> I love learning new tech and building fun projects! When I&apos;m not coding, you can usually find me binge-watching anime, baking, or lost in a good book.</p>
                     </div>
                     <div className = "grid grid-cols-2 gap-3.5">
                         <div className = "bg-background border-2 p-3.5 border-dark rounded-xl shadow-hard-sm">
-                            <span>studying</span>
-                            <strong>Computer Science, UH</strong>
+                            <span className = "font-mono text-[0.66rem] uppercase tracking-wider text-accent-quaternary-deep">studying</span>
+                            <strong className = "block mt-1 text-[0.95rem]">Computer Science, UH</strong>
                         </div>
                         <div className = "bg-background border-2 p-3.5 border-dark rounded-xl shadow-hard-sm">
-                            <span>role</span>
-                            <strong>Senior Web Developer and Content Strategy Intern</strong>
+                            <span className = "font-mono text-[0.66rem] uppercase tracking-wider text-accent-quaternary-deep">role</span>
+                            <strong className = "block mt-1 text-[0.95rem]">Senior Web Developer and Content Strategy Intern</strong>
                         </div>
                         <div className = "bg-background border-2 p-3.5 border-dark rounded-xl shadow-hard-sm">
-                            <span>based in</span>
-                            <strong>Houston, TX</strong>
+                            <span className = "font-mono text-[0.66rem] uppercase tracking-wider text-accent-quaternary-deep">based in</span>
+                            <strong className = "block mt-1 text-[0.95rem]">Houston, TX</strong>
                         </div>
                         <div className = "bg-background border-2 p-3.5 border-dark rounded-xl shadow-hard-sm">
-                            <span>currently</span>
-                            <strong>Interning + SWE hunting</strong>
+                            <span className = "font-mono text-[0.66rem] uppercase tracking-wider text-accent-quaternary-deep">currently</span>
+                            <strong className = "block mt-1 text-[0.95rem]">Interning + SWE hunting</strong>
                         </div>
                     </div>
                 </div>
