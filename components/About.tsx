@@ -7,6 +7,10 @@ export default function About() {
                     <div className = "bg-card p-7 border-2 border-dark rounded-2xl shadow-[6px_6px_0_var(--color-dark)]">
                         <span className = "font-mono text-xs uppercase tracking-wider text-accent-quaternary-deep"> who i am </span>
                         <p className = "mt-3 text-[#43485f]"> I love learning new tech and building fun projects! When I&apos;m not coding, you can usually find me binge-watching anime, baking, or lost in a good book.</p>
+                        <div>
+                            <span>currently</span>
+                            <span>playing Stardew Valley</span>
+                        </div>
                     </div>
                     <div className = "grid grid-cols-2 gap-3.5">
                         <div className = "bg-background border-2 p-3.5 border-dark rounded-xl shadow-hard-sm">
