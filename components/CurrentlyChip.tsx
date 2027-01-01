@@ -16,16 +16,18 @@ const current_items = [
 export default function CurrentlyChip() {
   const [index, setIndex] = useState(0);
   const item = current_items[index];
+  const [ready, setReady] = useState(false);
 
   useEffect(() => {
     setIndex(Math.floor(Math.random() * current_items.length));
+    setReady(true);
   }, []);
 
   return (
     <button
       type="button"
       onClick={() => setIndex((index + 1) % current_items.length)}
-      className="mt-5 inline-flex items-center gap-2 cursor-pointer bg-accent-quinary border-2 border-dark rounded-xl shadow-hard-sm px-3.5 py-1.5"
+      className={`mt-5 inline-flex items-center gap-2 cursor-pointer bg-accent-quinary border-2 border-dark rounded-xl shadow-hard-sm px-3.5 py-1.5 ${ready ? "" : "invisible"}`}
     >
       <Image
         src="/handheld.svg"
