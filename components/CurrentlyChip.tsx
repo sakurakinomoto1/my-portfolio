@@ -4,13 +4,48 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 
 const current_items = [
-  { label: "currently playing:", title: "Dressmaker" },
-  { label: "currently watching:", title: "Yona of the Dawn" },
-  { label: "currently reading:", title: "Though I Am An Inept Villainess" },
-  { label: "on repeat:", title: "EPIC The Musical" },
-  { label: "favorite food:", title: "Pasta" },
-  { label: "favorite drink:", title: "Oreo milkshakes" },
-  { label: "favorite language:", title: "Python" },
+  {
+    label: "currently playing:",
+    title: "Dressmaker",
+    color: "bg-accent-quinary",
+    icon: "/chip-icons/handheld.svg",
+  },
+  {
+    label: "currently watching:",
+    title: "Yona of the Dawn",
+    color: "bg-[#f28b8b]",
+    icon: "/chip-icons/tv.svg",
+  },
+  {
+    label: "currently reading:",
+    title: "Though I Am An Inept Villainess",
+    color: "bg-accent-tertiary",
+    icon: "/chip-icons/book.svg",
+  },
+  {
+    label: "on repeat:",
+    title: "EPIC The Musical",
+    color: "bg-[#c9d8ee]",
+    icon: "/chip-icons/headphones.svg",
+  },
+  {
+    label: "favorite food:",
+    title: "Pasta",
+    color: "bg-[#ffd2a8]",
+    icon: "/chip-icons/pasta.svg",
+  },
+  {
+    label: "favorite drink:",
+    title: "Oreo milkshakes",
+    color: "bg-[#fff3a6wd]",
+    icon: "/chip-icons/milkshake.svg",
+  },
+  {
+    label: "favorite language:",
+    title: "Python",
+    color: "bg-[#b3e1f5]",
+    icon: "/chip-icons/code.svg",
+  },
 ];
 
 export default function CurrentlyChip() {
@@ -27,13 +62,17 @@ export default function CurrentlyChip() {
     <button
       type="button"
       onClick={() => setIndex((index + 1) % current_items.length)}
-      className={`mt-5 inline-flex items-center gap-2 cursor-pointer bg-accent-quinary border-2 border-dark rounded-xl shadow-hard-sm px-3.5 py-1.5 ${ready ? "" : "invisible"}`}
+      className={`mt-5 inline-flex items-center gap-2 cursor-pointer ${
+        item.color
+      } border-2 border-dark rounded-xl shadow-hard-sm px-3.5 py-1.5 ${
+        ready ? "" : "invisible"
+      }`}
     >
       <Image
-        src="/handheld.svg"
+        src={item.icon}
         alt=""
-        width={34}
-        height={20}
+        width={36}
+        height={22}
         className="shrink-0"
       />
       <div className="flex items-baseline gap-2">
