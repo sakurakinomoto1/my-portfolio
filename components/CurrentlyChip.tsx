@@ -58,6 +58,13 @@ export default function CurrentlyChip() {
     setReady(true);
   }, []);
 
+  useEffect(() => {
+    current_items.forEach((item) => {
+      const preload = new window.Image();
+      preload.src = item.icon;
+    });
+  }, []);
+
   return (
     <button
       type="button"
