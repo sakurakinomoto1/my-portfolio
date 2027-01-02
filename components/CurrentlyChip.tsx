@@ -69,6 +69,7 @@ export default function CurrentlyChip() {
       }`}
     >
       <Image
+        key={item.icon}
         src={item.icon}
         alt=""
         width={36}
