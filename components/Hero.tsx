@@ -6,7 +6,7 @@ export default function Hero() {
   const links =
     "inline-flex items-center gap-2 font-display font-bold text-[0.95rem] px-5.5 py-3 border-2 border-dark rounded-xl shadow-hard-med transition duration-120 hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-hard-xsm active:translate-x-1 active:translate-y-1 active:shadow-none";
   return (
-    <section id="home" className="pt-8 pb-20">
+    <section id="home" className="pt-8 pb-10">
       <div className="max-w-295 mx-auto px-7 grid grid-cols-[1.05fr_0.95fr] gap-12 items-center">
         <div>
           <span className="font-mono text-xs uppercase tracking-wider text-accent-quaternary-deep inline-flex items-center gap-1.5">

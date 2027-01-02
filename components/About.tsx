@@ -2,7 +2,7 @@ import CurrentlyChip from "./CurrentlyChip";
 
 export default function About() {
   return (
-    <section id="about" className="py-17.5">
+    <section id="about" className="py-10">
       <div className="max-w-295 mx-auto px-7">
         <h2 className="font-display font-bold text-[2.1rem] mb-8">
           a little about me
