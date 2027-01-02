@@ -37,7 +37,7 @@ const current_items = [
   {
     label: "favorite drink:",
     title: "Oreo milkshakes",
-    color: "bg-[#fff3a6wd]",
+    color: "bg-[#fff3a6]",
     icon: "/chip-icons/milkshake.svg",
   },
   {
