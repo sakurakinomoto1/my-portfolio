@@ -19,7 +19,7 @@ export default function Hero() {
           <p className="text-base max-w-120 mt-4.5 text-[#43485f]">
             I&apos;m a Computer Science student at the University of Houston who
             loves creating technology that solves real problems, empowers
-            communities, and puts people first! 
+            communities, and puts people first!
           </p>
 
           <div className="inline-flex items-center gap-2 mt-4.5 bg-card border-2 border-dark rounded-full pl-2.5 pr-3.5 py-1.5 font-mono text-[0.78rem] shadow-hard-sm">
@@ -56,6 +56,7 @@ export default function Hero() {
                 src="/fariha_adil.jpg"
                 alt="Fariha Adil"
                 fill
+                sizes="300px"
               />
             </div>
             <div className="absolute -bottom-5.5 -right-4.5 bg-accent-secondary border-2 border-dark rounded-xl px-4 py-3 shadow-hard text-center min-w-25">
